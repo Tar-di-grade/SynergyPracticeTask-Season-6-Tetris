@@ -1,0 +1,15 @@
+G:\TetrisGame\TetrisGame\bin\Debug\TetrisGame.exe.config
+G:\TetrisGame\TetrisGame\bin\Debug\TetrisGame.exe
+G:\TetrisGame\TetrisGame\bin\Debug\TetrisGame.pdb
+G:\TetrisGame\TetrisGame\obj\Debug\TetrisGame.csproj.AssemblyReference.cache
+G:\TetrisGame\TetrisGame\obj\Debug\TetrisGame.csproj.CoreCompileInputs.cache
+G:\TetrisGame\TetrisGame\obj\Debug\TetrisGame.exe
+G:\TetrisGame\TetrisGame\obj\Debug\TetrisGame.pdb
+G:\TetrisGame\TetrisGame\obj\Debug\TetrisGame.exe.config
+C:\Users\Tardigrade\Desktop\TetrisGame\bin\Debug\TetrisGame.exe.config
+C:\Users\Tardigrade\Desktop\TetrisGame\bin\Debug\TetrisGame.exe
+C:\Users\Tardigrade\Desktop\TetrisGame\bin\Debug\TetrisGame.pdb
+C:\Users\Tardigrade\Desktop\TetrisGame\obj\Debug\TetrisGame.csproj.AssemblyReference.cache
+C:\Users\Tardigrade\Desktop\TetrisGame\obj\Debug\TetrisGame.csproj.CoreCompileInputs.cache
+C:\Users\Tardigrade\Desktop\TetrisGame\obj\Debug\TetrisGame.exe
+C:\Users\Tardigrade\Desktop\TetrisGame\obj\Debug\TetrisGame.pdb
